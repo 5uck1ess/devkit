@@ -2,7 +2,7 @@
   "mcpb/launcher/main.go": "ad2ce60992bcff323663ac31a63dfae93e782c8556043be8b77ece3b874ade36",
   "mcpb/launcher/go.mod": "7f2e8c3f695fe8cbe8cafa7eb9a269e8d0e5141023f2ea20ef5fc7cbd2f22bc2",
   "mcpb/launcher/main_test.go": "b723d82d0ce371a6c46eb062a1a312cf6aaaf306ef7edf40f3e35972cc4b153f",
-  "mcpb/manifest.json": "c8131e7a5e2aa88b312850a8b17b6143a1135013a93a1954aeb7553dc8cfb8ae",
+  "mcpb/manifest.json": "a6ac0f15bd107bf4f2a85fa666c9ad10fb1e118ca2957fcf389c6ee0572d4c46",
   "mcpb/server/devkit": "3833a48a67dfb8d9db7e1513617c0b1df5d7ebb6bf0c3023c60ab048ed63002f",
-  "mcpb/server/devkit.exe": "9ede2f944c127dfc90a7d2f24787aae15b6933afef26dd9de91dd3b68d21492a"
+  "mcpb/server/devkit.exe": "49c9ece01df1aaaa3e6d76b59f73b72d09c46997b29ae746b67b5cbc84709b0e"
 }
